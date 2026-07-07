@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Finance Up | Controle Financeiro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<main class="container">
+
+
+    <section class="app">
+
+
+        <header class="header">
+
+            <div>
+
+                <h1>💙 Finance Up</h1>
+
+                <p>
+                    Seu dinheiro organizado, seu futuro elevado.
+                </p>
+
+            </div>
+
+
+        </header>
+
+
+
+        <section class="cards">
+
+
+            <div class="card">
+
+                <span>
+                    Entradas
+                </span>
+
+                <h2 id="entradas">
+                    R$ 0,00
+                </h2>
+
+            </div>
+
+
+
+            <div class="card">
+
+                <span>
+                    Saídas
+                </span>
+
+                <h2 id="saidas">
+                    R$ 0,00
+                </h2>
+
+            </div>
+
+
+
+
+            <div class="card saldo-card">
+
+                <span>
+                    Saldo Atual
+                </span>
+
+                <h2 id="saldo">
+                    R$ 0,00
+                </h2>
+
+            </div>
+
+
+
+        </section>
+
+
+
+
+
+        <section class="form">
+
+
+            <h2>
+                Novo lançamento
+            </h2>
+
+
+
+            <input 
+            id="descricao"
+            type="text"
+            placeholder="Descrição">
+
+
+            <input 
+            id="valor"
+            type="number"
+            placeholder="Valor">
+
+
+
+            <select id="tipo">
+
+                <option value="entrada">
+                    Entrada
+                </option>
+
+
+                <option value="saida">
+                    Saída
+                </option>
+
+
+            </select>
+
+
+
+
+            <button id="adicionar">
+
+                Adicionar
+
+            </button>
+
+
+
+        </section>
+
+
+
+
+
+        <section class="historico">
+
+
+            <h2>
+                Histórico
+            </h2>
+
+
+
+            <ul id="lista">
+
+            </ul>
+
+
+
+        </section>
+
+
+
+    </section>
+
+
+</main>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+
+</html>
